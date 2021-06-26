@@ -15,4 +15,5 @@
 >  * 프로젝트를 마치며..
 
 4. 참조
->  * [협업 블로그 소개] (https://github.com/42-JMJ/iOS-App-Project/wiki)
+>  * [협업 블로그 소개](https://velog.io/@hidaehyunlee/Github로-협업하기)
+>  * [협업 블로그 github](https://github.com/42-JMJ/iOS-App-Project)
