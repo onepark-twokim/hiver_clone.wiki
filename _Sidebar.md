@@ -4,7 +4,7 @@
 2. 협업
 >  * 팀 소개
 >  * 개발 환경
->  * 협업 컨벤션
+>  * [협업 컨벤션](https://github.com/onepark-twokim/hiver_clone/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 3. 기록
 >  * 전체 일정
