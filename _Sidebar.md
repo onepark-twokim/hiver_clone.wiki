@@ -7,7 +7,7 @@
 >  * [협업 컨벤션](https://github.com/onepark-twokim/hiver_clone/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 3. 기록
->  * 전체 일정
+>  * [전체 일정](https://docs.google.com/spreadsheets/d/1Ik02YA_DJ9hkh-IEIlbGDD8nRME1QacXrsEwjcCxfqg/edit#gid=0)
 >  * 주차 별 회의록
 >     - 1주차
 >     - [2주차](https://github.com/onepark-twokim/hiver_clone/wiki/2021-06-22-%ED%95%98%EC%9D%B4%EB%B2%84-%ED%81%B4%EB%A1%A0-%EC%BD%94%EB%94%A9-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
