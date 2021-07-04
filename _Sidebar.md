@@ -3,7 +3,7 @@
 
 2. 협업
 >  * 팀 소개
->  * 개발 환경
+>  * [개발 환경](https://github.com/onepark-twokim/hiver_clone/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
 >  * [협업 컨벤션](https://github.com/onepark-twokim/hiver_clone/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 3. 기록
