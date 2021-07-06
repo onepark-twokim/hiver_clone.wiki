@@ -12,6 +12,6 @@ Make more services 🙂.
     - **[김남곤](https://github.com/namgonkim)** [팀장]
         - 프로젝트 총괄
     - **[김광채](https://github.com/kimkc)**
-        - 기록관리 총괄, 백엔드 총괄
+        - 백엔드 총괄
     - **[박원진](https://github.com/wonwon1)**
-        - 데이터베이스 총괄
+        - 프론트엔드 총괄
