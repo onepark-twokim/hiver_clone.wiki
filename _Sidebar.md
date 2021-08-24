@@ -20,6 +20,7 @@
 >     - [9주차](https://github.com/onepark-twokim/hiver_clone/wiki/2021-08-01-~-2021-08-07-%ED%95%98%EC%9D%B4%EB%B2%84-%ED%81%B4%EB%A1%A0-%EC%BD%94%EB%94%A9-9%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 >     - [10주차](https://github.com/onepark-twokim/hiver_clone/wiki/2021.08.10-~-2021.08.14-%ED%95%98%EC%9D%B4%EB%B2%84-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9-10%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 >     - [11주차](https://github.com/onepark-twokim/hiver_clone/wiki/2021.08.17-~-2021.08.21-%ED%95%98%EC%9D%B4%EB%B2%84-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9-11%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+>     - [12주차](https://github.com/onepark-twokim/hiver_clone/wiki/2021.08.24-~-2021.08.27-%ED%95%98%EC%9D%B4%EB%B2%84-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9-12%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 >  * 프로젝트를 마치며..
 
 4. 참조
